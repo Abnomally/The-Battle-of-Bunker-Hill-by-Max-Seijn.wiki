@@ -1,0 +1,1 @@
+![Map](https://en.wikipedia.org/wiki/Battle_of_Bunker_Hill#/media/File:Array_of_American_Forces_on_the_Field_at_the_Battle_of_Breeds_Hill.png)
